@@ -9,8 +9,8 @@ Hello! I am an aspiring cybersecurity student with a strong foundation in Python
 - Linux Basics (Learning)
 
 ## Projects
-- Password Strength Checker 🚧
-- Port Scanner 🚧
+- Password Strength Checker 
+- Port Scanner 
 
 ## Goals
 - Build practical cybersecurity projects
